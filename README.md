@@ -15,9 +15,9 @@ I “master” Theory of Computation by staring at Turing Machines until they st
 Also Interested in:
 
 *  Asked ChatGPT to explain itself; it had an existential crisis and suggested I touch grass...
-* I encrypt “password123” so securely that even I can’t decrypt it)
-* My first nmap scan was so polite the firewall sent flowers… then blocked me forever)
-* DevOps & Softwares I make is like my portfolio, which are a permanent 404 — much like my unified theory of everything  in physics.
+* I encrypt “password123” so securely that even I can’t decrypt it...
+* My first nmap scan was so polite the firewall sent flowers… then blocked me forever...
+* DevOps & Softwares I make is like my portfolio, which are a permanent 404...
 
 In physics I pretend to unify gravity and quantum mechanics.  
 In reality I can’t unify my socks after laundry.
@@ -25,16 +25,10 @@ In reality I can’t unify my socks after laundry.
 > Everything you just read is false. This very sentence is both true and unprovable.  
 Truth is the axiom you cannot prove — which is why all consistent systems are beautifully, hilariously incomplete… just like me.
 
-— _Someone Gödel
+— Someone Gödel
 
 ---
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500">
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FFC6,100:000000&height=120&section=footer"/>
 </p>
