@@ -14,5 +14,5 @@ I study Theory of Computation by staring at Turing Machines until one whispers, 
 ---
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contributions" width="600">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contributions" width="400">
 </p>
