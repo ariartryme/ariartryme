@@ -6,18 +6,14 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=2800&pause=700&color=0C76EC&center=true&vCenter=true&width=720&lines=I+DO+NOT+CODE.+I+DECODE.;sudo+apt-get+install+reality...404;YAML+is+a+war+crime;Everything+is+a+file+(including+trauma);Physics+is+just+the+universe's+API+documentation+—;Too+bad+it's+written+in+broken+LaTeX." />
 </p>
 
----
 
-> **I'm not a coder, I'm trying to pretend that I have a damn clue...**
-
-I “master” Theory of Computation by staring at Turing Machines until they stare back and whisper, “This computation does not halt… and neither does your impostor syndrome.” My brain is a non-deterministic Turing Machine running on expired yogurt and spite. Dream of building a Universal Turing Machine in my basement… but my laptop exhausts its infinite tape after three Chrome tabs and one quantum entanglement explainer. I have **rage-quit** the bloated GUI wasteland for the terminal tunnel. To me, a desktop environment is just a bloated web browser pretending to be an OS. If it cannot be piped through `awk`, it's probably just JavaScript in disguise not a worthy von Neuman architecture. I don't develop; I perform **computational archaeology** on the ruins of someone else's Stack Overflow copy-paste. My life is a continuous integration pipeline with zero test coverage. I debug code like I understand quantum mechanics: everything works until I observe it. Quantum mechanics is just nature's material way of running async/await. Gravity is the kernel panic when the universe runs out of memory. Obsessed with Gödel’s Incompleteness Theorems — because nothing screams “deep thinker” like formally proving that some truths (especially my coding ability) are forever unprovable in any consistent system.
+I study Theory of Computation by staring at Turing Machines until one whispers, “I don’t halt. Neither does your impostor syndrome.” My brain is nondeterministic and runs on expired yogurt and spite. I want to build a Universal Turing Machine in my basement, but Chrome has already claimed the infinite tape. I rage-quit the GUI for the terminal. If I can’t pipe it through awk, I assume it’s JavaScript wearing a fake moustache. I don’t develop software. I do archaeology on other people’s Stack Overflow answers. My code works perfectly until observed. Quantum mechanics is nature’s async/await. Gravity is what happens when nobody frees the memory. I love Gödel because he proved some truths can’t be proved. My coding ability is one of them.
 
 ### Interested in:
 
-* ChatGPT to explain itself; it had an existential crisis and suggested I touch grass...
-* I encrypt “password123” so securely that even I can’t decrypt it...
-* My first nmap scan was so polite the firewall sent flowers… then blocked me forever...
-* DevOps & Softwares I make is like my portfolio, which are a permanent 404...
+* I asked ChatGPT to explain itself. It had an existential crisis and told me to touch grass.
+* I encrypted “password123” so securely that even I can’t get it back.
+* My first nmap scan was so polite the firewall sent flowers, then blocked me forever.
 
 ![Profile views](https://counter.kuber.studio/ariartryme/hacker/count.svg)
 ---
