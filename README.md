@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="500">
+  <img src="https://global.discourse-cdn.com/wolfram/original/3X/a/b/ab126dc61472fa7b0f9138567e16f943a45d234d.gif" width="500">
 </p>
 
 <p align="center">
