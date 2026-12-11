@@ -12,23 +12,14 @@
 
 I “master” Theory of Computation by staring at Turing Machines until they stare back and whisper, “This computation does not halt… and neither does your impostor syndrome.” My brain is a non-deterministic Turing Machine running on expired yogurt and spite. Dream of building a Universal Turing Machine in my basement… but my laptop exhausts its infinite tape after three Chrome tabs and one quantum entanglement explainer. I have **rage-quit** the bloated GUI wasteland for the terminal tunnel. To me, a desktop environment is just a bloated web browser pretending to be an OS. If it cannot be piped through `awk`, it's probably just JavaScript in disguise not a worthy von Neuman architecture. I don't develop; I perform **computational archaeology** on the ruins of someone else's Stack Overflow copy-paste. My life is a continuous integration pipeline with zero test coverage. I debug code like I understand quantum mechanics: everything works until I observe it. Quantum mechanics is just nature's material way of running async/await. Gravity is the kernel panic when the universe runs out of memory. Obsessed with Gödel’s Incompleteness Theorems — because nothing screams “deep thinker” like formally proving that some truths (especially my coding ability) are forever unprovable in any consistent system.
 
-![Profile views](https://counter.kuber.studio/ariartryme/hacker/count.svg)
+### Interested in:
 
-Also Interested in:
-
-*  Asked ChatGPT to explain itself; it had an existential crisis and suggested I touch grass...
+* ChatGPT to explain itself; it had an existential crisis and suggested I touch grass...
 * I encrypt “password123” so securely that even I can’t decrypt it...
 * My first nmap scan was so polite the firewall sent flowers… then blocked me forever...
 * DevOps & Softwares I make is like my portfolio, which are a permanent 404...
 
-In physics I pretend to unify gravity and quantum mechanics.  
-In reality I can’t unify my socks after laundry.
-
-> Everything you just read is false. This very sentence is both true and unprovable.  
-Truth is the axiom you cannot prove — which is why all consistent systems are beautifully, hilariously incomplete… just like me.
-
-— Someone Gödel
-
+![Profile views](https://counter.kuber.studio/ariartryme/hacker/count.svg)
 ---
 
 <p align="center">
