@@ -11,9 +11,6 @@ I study Theory of Computation by staring at Turing Machines until one whispers, 
 * My first nmap scan was so polite the firewall sent flowers, then blocked me forever.
 
 ![Profile views](https://counter.kuber.studio/ariartryme/hacker/count.svg)
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ariartryme&label=VISITORS&color=00ff41&style=for-the-badge" alt="Profile views">
-</p>
 ---
 
 <p align="center">
